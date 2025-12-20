@@ -1,10 +1,11 @@
 // app/page.tsx
 import Link from "next/link";
 import Image from "next/image";
+import "./globals.css";
 
 export default function Home() {
   return (
-    <div className="grid gap-8">
+    <div className="grid gap-8 ">
       <section className="grid md:grid-cols-2 gap-6 items-center">
         <div>
           <h1 className="text-4xl font-bold">Apprends l'IA et le Web, étape par étape</h1>

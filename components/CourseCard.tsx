@@ -2,6 +2,7 @@
 "use client";
 import Link from "next/link";
 
+
 export default function CourseCard({ course }: { course: any }) {
   return (
     <article className="card">
